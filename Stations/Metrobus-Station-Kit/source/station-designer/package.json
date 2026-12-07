@@ -1,0 +1,17 @@
+{
+  "name": "station-designer",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "generate": "node generate.js",
+    "preview": "node build-preview.js",
+    "render": "node render.js",
+    "all": "node generate.js && node build-preview.js && node render.js"
+  },
+  "dependencies": {
+    "three": "0.170.0"
+  },
+  "devDependencies": {
+    "puppeteer-core": "^23.11.1"
+  }
+}

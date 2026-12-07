@@ -1,0 +1,951 @@
+{
+ "generatedAt": "2026-11-24T00:37:10.525Z",
+ "out": "ModelSource/Stations/v2",
+ "stations": {
+  "zeytinburnu": {
+   "lod0Triangles": 10824,
+   "lod0UniqueTriangles": 1990,
+   "modules": 27,
+   "instances": 233,
+   "materials": [
+    "st_concrete",
+    "st_steel",
+    "st_finish",
+    "st_tactile",
+    "st_glass",
+    "st_light"
+   ],
+   "lod1Triangles": 252,
+   "lod1Materials": [
+    "st_concrete",
+    "st_steel",
+    "st_finish",
+    "st_tactile",
+    "st_glass",
+    "st_light"
+   ],
+   "perModule": {
+    "platform_seg": {
+     "instances": 30,
+     "trisEach": 18,
+     "tris": 540
+    },
+    "platform_cap": {
+     "instances": 2,
+     "trisEach": 2,
+     "tris": 4
+    },
+    "rib_arched": {
+     "instances": 10,
+     "trisEach": 112,
+     "tris": 1120
+    },
+    "columns_arched": {
+     "instances": 10,
+     "trisEach": 76,
+     "tris": 760
+    },
+    "roof_bay_arched": {
+     "instances": 9,
+     "trisEach": 64,
+     "tris": 576
+    },
+    "led_bay_arched": {
+     "instances": 9,
+     "trisEach": 36,
+     "tris": 324
+    },
+    "bench": {
+     "instances": 10,
+     "trisEach": 120,
+     "tris": 1200
+    },
+    "windbreak": {
+     "instances": 5,
+     "trisEach": 34,
+     "tris": 170
+    },
+    "bin": {
+     "instances": 4,
+     "trisEach": 48,
+     "tris": 192
+    },
+    "info_display_arched": {
+     "instances": 2,
+     "trisEach": 36,
+     "tris": 72
+    },
+    "name_sign_arched": {
+     "instances": 2,
+     "trisEach": 48,
+     "tris": 96
+    },
+    "turnstile": {
+     "instances": 8,
+     "trisEach": 24,
+     "tris": 192
+    },
+    "fence_panel": {
+     "instances": 48,
+     "trisEach": 18,
+     "tris": 864
+    },
+    "ticket_machine": {
+     "instances": 1,
+     "trisEach": 22,
+     "tris": 22
+    },
+    "bridge_seg": {
+     "instances": 19,
+     "trisEach": 100,
+     "tris": 1900
+    },
+    "bridge_led": {
+     "instances": 19,
+     "trisEach": 10,
+     "tris": 190
+    },
+    "bridge_side": {
+     "instances": 28,
+     "trisEach": 26,
+     "tris": 728
+    },
+    "bridge_end": {
+     "instances": 2,
+     "trisEach": 66,
+     "tris": 132
+    },
+    "stair_platform": {
+     "instances": 1,
+     "trisEach": 420,
+     "tris": 420
+    },
+    "stair_led_platform": {
+     "instances": 1,
+     "trisEach": 16,
+     "tris": 16
+    },
+    "lift_platform": {
+     "instances": 1,
+     "trisEach": 82,
+     "tris": 82
+    },
+    "pier_platform": {
+     "instances": 2,
+     "trisEach": 36,
+     "tris": 72
+    },
+    "stair_outer": {
+     "instances": 2,
+     "trisEach": 432,
+     "tris": 864
+    },
+    "stair_led_outer": {
+     "instances": 2,
+     "trisEach": 16,
+     "tris": 32
+    },
+    "lift_outer": {
+     "instances": 2,
+     "trisEach": 82,
+     "tris": 164
+    },
+    "pier_outer": {
+     "instances": 2,
+     "trisEach": 36,
+     "tris": 72
+    },
+    "landing_slab": {
+     "instances": 2,
+     "trisEach": 10,
+     "tris": 20
+    }
+   },
+   "bytesLOD0": 150956,
+   "bytesLOD1": 16596,
+   "meta": {
+    "length": 116.7,
+    "width": 7.2,
+    "canopy": "arched",
+    "bays": 9,
+    "bayLength": 7.892,
+    "roofStart": -13.876,
+    "bridgeZ": -32.676,
+    "span": 59.5
+   }
+  },
+  "topkapi": {
+   "lod0Triangles": 7506,
+   "lod0UniqueTriangles": 1920,
+   "modules": 26,
+   "instances": 163,
+   "materials": [
+    "st_concrete",
+    "st_steel",
+    "st_finish",
+    "st_tactile",
+    "st_glass",
+    "st_light"
+   ],
+   "lod1Triangles": 182,
+   "lod1Materials": [
+    "st_concrete",
+    "st_steel",
+    "st_finish",
+    "st_tactile",
+    "st_glass",
+    "st_light"
+   ],
+   "perModule": {
+    "platform_seg": {
+     "instances": 18,
+     "trisEach": 18,
+     "tris": 324
+    },
+    "platform_cap": {
+     "instances": 2,
+     "trisEach": 2,
+     "tris": 4
+    },
+    "rib_butterfly": {
+     "instances": 6,
+     "trisEach": 96,
+     "tris": 576
+    },
+    "columns_butterfly": {
+     "instances": 6,
+     "trisEach": 44,
+     "tris": 264
+    },
+    "roof_bay_butterfly": {
+     "instances": 5,
+     "trisEach": 64,
+     "tris": 320
+    },
+    "led_bay_butterfly": {
+     "instances": 5,
+     "trisEach": 36,
+     "tris": 180
+    },
+    "bench": {
+     "instances": 6,
+     "trisEach": 120,
+     "tris": 720
+    },
+    "windbreak": {
+     "instances": 3,
+     "trisEach": 34,
+     "tris": 102
+    },
+    "bin": {
+     "instances": 2,
+     "trisEach": 48,
+     "tris": 96
+    },
+    "info_display_butterfly": {
+     "instances": 1,
+     "trisEach": 36,
+     "tris": 36
+    },
+    "name_sign_butterfly": {
+     "instances": 2,
+     "trisEach": 48,
+     "tris": 96
+    },
+    "turnstile": {
+     "instances": 4,
+     "trisEach": 24,
+     "tris": 96
+    },
+    "fence_panel": {
+     "instances": 36,
+     "trisEach": 18,
+     "tris": 648
+    },
+    "bridge_seg": {
+     "instances": 15,
+     "trisEach": 100,
+     "tris": 1500
+    },
+    "bridge_led": {
+     "instances": 15,
+     "trisEach": 10,
+     "tris": 150
+    },
+    "bridge_side": {
+     "instances": 20,
+     "trisEach": 26,
+     "tris": 520
+    },
+    "bridge_end": {
+     "instances": 2,
+     "trisEach": 66,
+     "tris": 132
+    },
+    "stair_platform": {
+     "instances": 1,
+     "trisEach": 420,
+     "tris": 420
+    },
+    "stair_led_platform": {
+     "instances": 1,
+     "trisEach": 16,
+     "tris": 16
+    },
+    "lift_platform": {
+     "instances": 1,
+     "trisEach": 82,
+     "tris": 82
+    },
+    "pier_platform": {
+     "instances": 2,
+     "trisEach": 36,
+     "tris": 72
+    },
+    "stair_outer": {
+     "instances": 2,
+     "trisEach": 432,
+     "tris": 864
+    },
+    "stair_led_outer": {
+     "instances": 2,
+     "trisEach": 16,
+     "tris": 32
+    },
+    "lift_outer": {
+     "instances": 2,
+     "trisEach": 82,
+     "tris": 164
+    },
+    "pier_outer": {
+     "instances": 2,
+     "trisEach": 36,
+     "tris": 72
+    },
+    "landing_slab": {
+     "instances": 2,
+     "trisEach": 10,
+     "tris": 20
+    }
+   },
+   "bytesLOD0": 139812,
+   "bytesLOD1": 12788,
+   "meta": {
+    "length": 70,
+    "width": 4,
+    "canopy": "butterfly",
+    "bays": 5,
+    "bayLength": 6.92,
+    "roofStart": -0.8,
+    "bridgeZ": -19.6,
+    "span": 47.9
+   }
+  },
+  "mecidiyekoy": {
+   "lod0Triangles": 11506,
+   "lod0UniqueTriangles": 1990,
+   "modules": 27,
+   "instances": 250,
+   "materials": [
+    "st_concrete",
+    "st_steel",
+    "st_finish",
+    "st_tactile",
+    "st_glass",
+    "st_light"
+   ],
+   "lod1Triangles": 252,
+   "lod1Materials": [
+    "st_concrete",
+    "st_steel",
+    "st_finish",
+    "st_tactile",
+    "st_glass",
+    "st_light"
+   ],
+   "perModule": {
+    "platform_seg": {
+     "instances": 29,
+     "trisEach": 18,
+     "tris": 522
+    },
+    "platform_cap": {
+     "instances": 2,
+     "trisEach": 2,
+     "tris": 4
+    },
+    "rib_arched": {
+     "instances": 10,
+     "trisEach": 112,
+     "tris": 1120
+    },
+    "columns_arched": {
+     "instances": 10,
+     "trisEach": 76,
+     "tris": 760
+    },
+    "roof_bay_arched": {
+     "instances": 9,
+     "trisEach": 64,
+     "tris": 576
+    },
+    "led_bay_arched": {
+     "instances": 9,
+     "trisEach": 36,
+     "tris": 324
+    },
+    "bench": {
+     "instances": 10,
+     "trisEach": 120,
+     "tris": 1200
+    },
+    "windbreak": {
+     "instances": 5,
+     "trisEach": 34,
+     "tris": 170
+    },
+    "bin": {
+     "instances": 4,
+     "trisEach": 48,
+     "tris": 192
+    },
+    "info_display_arched": {
+     "instances": 2,
+     "trisEach": 36,
+     "tris": 72
+    },
+    "name_sign_arched": {
+     "instances": 2,
+     "trisEach": 48,
+     "tris": 96
+    },
+    "turnstile": {
+     "instances": 8,
+     "trisEach": 24,
+     "tris": 192
+    },
+    "fence_panel": {
+     "instances": 48,
+     "trisEach": 18,
+     "tris": 864
+    },
+    "ticket_machine": {
+     "instances": 1,
+     "trisEach": 22,
+     "tris": 22
+    },
+    "bridge_seg": {
+     "instances": 23,
+     "trisEach": 100,
+     "tris": 2300
+    },
+    "bridge_led": {
+     "instances": 23,
+     "trisEach": 10,
+     "tris": 230
+    },
+    "bridge_side": {
+     "instances": 38,
+     "trisEach": 26,
+     "tris": 988
+    },
+    "bridge_end": {
+     "instances": 2,
+     "trisEach": 66,
+     "tris": 132
+    },
+    "stair_platform": {
+     "instances": 1,
+     "trisEach": 420,
+     "tris": 420
+    },
+    "stair_led_platform": {
+     "instances": 1,
+     "trisEach": 16,
+     "tris": 16
+    },
+    "lift_platform": {
+     "instances": 1,
+     "trisEach": 82,
+     "tris": 82
+    },
+    "pier_platform": {
+     "instances": 2,
+     "trisEach": 36,
+     "tris": 72
+    },
+    "stair_outer": {
+     "instances": 2,
+     "trisEach": 432,
+     "tris": 864
+    },
+    "stair_led_outer": {
+     "instances": 2,
+     "trisEach": 16,
+     "tris": 32
+    },
+    "lift_outer": {
+     "instances": 2,
+     "trisEach": 82,
+     "tris": 164
+    },
+    "pier_outer": {
+     "instances": 2,
+     "trisEach": 36,
+     "tris": 72
+    },
+    "landing_slab": {
+     "instances": 2,
+     "trisEach": 10,
+     "tris": 20
+    }
+   },
+   "bytesLOD0": 153876,
+   "bytesLOD1": 16612,
+   "meta": {
+    "length": 113.3,
+    "width": 7,
+    "canopy": "arched",
+    "bays": 9,
+    "bayLength": 7.597,
+    "roofStart": -12.924,
+    "bridgeZ": -31.724,
+    "span": 73.6
+   }
+  },
+  "generic": {
+   "lod0Triangles": 9148,
+   "lod0UniqueTriangles": 1860,
+   "modules": 27,
+   "instances": 223,
+   "materials": [
+    "st_concrete",
+    "st_steel",
+    "st_finish",
+    "st_tactile",
+    "st_glass",
+    "st_light"
+   ],
+   "lod1Triangles": 266,
+   "lod1Materials": [
+    "st_concrete",
+    "st_steel",
+    "st_finish",
+    "st_tactile",
+    "st_glass",
+    "st_light"
+   ],
+   "perModule": {
+    "platform_seg": {
+     "instances": 30,
+     "trisEach": 18,
+     "tris": 540
+    },
+    "platform_cap": {
+     "instances": 2,
+     "trisEach": 2,
+     "tris": 4
+    },
+    "rib_modular": {
+     "instances": 11,
+     "trisEach": 8,
+     "tris": 88
+    },
+    "columns_modular": {
+     "instances": 11,
+     "trisEach": 76,
+     "tris": 836
+    },
+    "roof_bay_modular": {
+     "instances": 10,
+     "trisEach": 38,
+     "tris": 380
+    },
+    "led_bay_modular": {
+     "instances": 10,
+     "trisEach": 36,
+     "tris": 360
+    },
+    "bench": {
+     "instances": 10,
+     "trisEach": 120,
+     "tris": 1200
+    },
+    "windbreak": {
+     "instances": 5,
+     "trisEach": 34,
+     "tris": 170
+    },
+    "bin": {
+     "instances": 5,
+     "trisEach": 48,
+     "tris": 240
+    },
+    "info_display_modular": {
+     "instances": 3,
+     "trisEach": 36,
+     "tris": 108
+    },
+    "name_sign_modular": {
+     "instances": 2,
+     "trisEach": 48,
+     "tris": 96
+    },
+    "turnstile": {
+     "instances": 6,
+     "trisEach": 24,
+     "tris": 144
+    },
+    "fence_panel": {
+     "instances": 48,
+     "trisEach": 18,
+     "tris": 864
+    },
+    "ticket_machine": {
+     "instances": 1,
+     "trisEach": 22,
+     "tris": 22
+    },
+    "bridge_seg": {
+     "instances": 15,
+     "trisEach": 100,
+     "tris": 1500
+    },
+    "bridge_led": {
+     "instances": 15,
+     "trisEach": 10,
+     "tris": 150
+    },
+    "bridge_side": {
+     "instances": 22,
+     "trisEach": 26,
+     "tris": 572
+    },
+    "bridge_end": {
+     "instances": 2,
+     "trisEach": 66,
+     "tris": 132
+    },
+    "stair_platform": {
+     "instances": 1,
+     "trisEach": 420,
+     "tris": 420
+    },
+    "stair_led_platform": {
+     "instances": 1,
+     "trisEach": 16,
+     "tris": 16
+    },
+    "lift_platform": {
+     "instances": 1,
+     "trisEach": 82,
+     "tris": 82
+    },
+    "pier_platform": {
+     "instances": 2,
+     "trisEach": 36,
+     "tris": 72
+    },
+    "stair_outer": {
+     "instances": 2,
+     "trisEach": 432,
+     "tris": 864
+    },
+    "stair_led_outer": {
+     "instances": 2,
+     "trisEach": 16,
+     "tris": 32
+    },
+    "lift_outer": {
+     "instances": 2,
+     "trisEach": 82,
+     "tris": 164
+    },
+    "pier_outer": {
+     "instances": 2,
+     "trisEach": 36,
+     "tris": 72
+    },
+    "landing_slab": {
+     "instances": 2,
+     "trisEach": 10,
+     "tris": 20
+    }
+   }
+  }
+ },
+ "kit": {
+  "platform_seg_4m": {
+   "tris": 18,
+   "materials": [
+    "st_concrete",
+    "st_steel",
+    "st_finish",
+    "st_tactile"
+   ]
+  },
+  "platform_cap": {
+   "tris": 2,
+   "materials": [
+    "st_concrete"
+   ]
+  },
+  "rib_arched": {
+   "tris": 112,
+   "materials": [
+    "st_steel"
+   ]
+  },
+  "columns_arched": {
+   "tris": 76,
+   "materials": [
+    "st_steel"
+   ]
+  },
+  "roof_bay_arched_8m": {
+   "tris": 64,
+   "materials": [
+    "st_steel",
+    "st_finish",
+    "st_glass"
+   ]
+  },
+  "led_bay_arched_8m": {
+   "tris": 36,
+   "materials": [
+    "st_steel",
+    "st_light"
+   ]
+  },
+  "rib_butterfly": {
+   "tris": 96,
+   "materials": [
+    "st_steel"
+   ]
+  },
+  "columns_butterfly": {
+   "tris": 44,
+   "materials": [
+    "st_steel"
+   ]
+  },
+  "roof_bay_butterfly_8m": {
+   "tris": 64,
+   "materials": [
+    "st_steel",
+    "st_finish",
+    "st_glass"
+   ]
+  },
+  "led_bay_butterfly_8m": {
+   "tris": 36,
+   "materials": [
+    "st_steel",
+    "st_light"
+   ]
+  },
+  "rib_flat": {
+   "tris": 8,
+   "materials": [
+    "st_steel"
+   ]
+  },
+  "columns_flat": {
+   "tris": 76,
+   "materials": [
+    "st_steel"
+   ]
+  },
+  "roof_bay_flat_8m": {
+   "tris": 36,
+   "materials": [
+    "st_steel",
+    "st_finish",
+    "st_glass"
+   ]
+  },
+  "led_bay_flat_8m": {
+   "tris": 36,
+   "materials": [
+    "st_steel",
+    "st_light"
+   ]
+  },
+  "rib_modular": {
+   "tris": 8,
+   "materials": [
+    "st_steel"
+   ]
+  },
+  "columns_modular": {
+   "tris": 76,
+   "materials": [
+    "st_steel"
+   ]
+  },
+  "roof_bay_modular_8m": {
+   "tris": 38,
+   "materials": [
+    "st_steel",
+    "st_finish",
+    "st_glass"
+   ]
+  },
+  "led_bay_modular_8m": {
+   "tris": 36,
+   "materials": [
+    "st_steel",
+    "st_light"
+   ]
+  },
+  "bench": {
+   "tris": 120,
+   "materials": [
+    "st_steel",
+    "st_finish"
+   ]
+  },
+  "windbreak": {
+   "tris": 34,
+   "materials": [
+    "st_steel",
+    "st_glass"
+   ]
+  },
+  "bin": {
+   "tris": 48,
+   "materials": [
+    "st_steel",
+    "st_finish"
+   ]
+  },
+  "turnstile": {
+   "tris": 24,
+   "materials": [
+    "st_steel",
+    "st_finish",
+    "st_glass",
+    "st_light"
+   ]
+  },
+  "ticket_machine": {
+   "tris": 22,
+   "materials": [
+    "st_steel",
+    "st_finish",
+    "st_light"
+   ]
+  },
+  "fence_panel": {
+   "tris": 18,
+   "materials": [
+    "st_steel",
+    "st_glass"
+   ]
+  },
+  "bridge_end": {
+   "tris": 66,
+   "materials": [
+    "st_steel",
+    "st_glass"
+   ]
+  },
+  "landing_slab": {
+   "tris": 10,
+   "materials": [
+    "st_concrete"
+   ]
+  },
+  "info_display": {
+   "tris": 36,
+   "materials": [
+    "st_steel",
+    "st_light"
+   ]
+  },
+  "name_sign": {
+   "tris": 48,
+   "materials": [
+    "st_steel",
+    "st_finish",
+    "st_light"
+   ]
+  },
+  "bridge_seg_3m": {
+   "tris": 100,
+   "materials": [
+    "st_concrete",
+    "st_steel",
+    "st_glass"
+   ]
+  },
+  "bridge_side_3m": {
+   "tris": 26,
+   "materials": [
+    "st_steel",
+    "st_glass"
+   ]
+  },
+  "bridge_led_3m": {
+   "tris": 10,
+   "materials": [
+    "st_light"
+   ]
+  },
+  "stair_platform_6.7": {
+   "tris": 420,
+   "materials": [
+    "st_concrete",
+    "st_steel",
+    "st_tactile",
+    "st_glass"
+   ]
+  },
+  "stair_outer_6.7": {
+   "tris": 432,
+   "materials": [
+    "st_concrete",
+    "st_steel",
+    "st_tactile",
+    "st_glass"
+   ]
+  },
+  "stair_led_6.7": {
+   "tris": 16,
+   "materials": [
+    "st_light"
+   ]
+  },
+  "lift_platform_6.7": {
+   "tris": 82,
+   "materials": [
+    "st_steel",
+    "st_finish",
+    "st_glass",
+    "st_light"
+   ]
+  },
+  "lift_outer_6.7": {
+   "tris": 82,
+   "materials": [
+    "st_steel",
+    "st_finish",
+    "st_glass",
+    "st_light"
+   ]
+  },
+  "pier_platform": {
+   "tris": 36,
+   "materials": [
+    "st_steel"
+   ]
+  },
+  "pier_outer": {
+   "tris": 36,
+   "materials": [
+    "st_steel"
+   ]
+  },
+  "_bytes": 166984
+ }
+}

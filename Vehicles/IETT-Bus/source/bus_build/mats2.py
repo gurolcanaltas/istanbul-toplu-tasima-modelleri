@@ -1,0 +1,6 @@
+exec(open(LIB).read())
+set_principled(bpy.data.materials['Glass_Blue'],alpha=.52,color=srgb('14161A'))
+set_principled(bpy.data.materials['Interior_Wall'],color=srgb('74777B'))
+set_principled(bpy.data.materials['Interior_Ceiling'],color=srgb('A9ABAD'))
+set_principled(bpy.data.materials['Lamp_White'],strength=.45)
+set_principled(bpy.data.materials['Livery_Yellow'],color=srgb('FFD800'))

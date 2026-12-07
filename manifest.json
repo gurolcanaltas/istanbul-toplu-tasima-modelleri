@@ -1,0 +1,447 @@
+{
+  "mode" : "day",
+  "models" : [
+    {
+      "boundingBoxSizeMeters" : [
+        3.2100000381469727,
+        3.3418400287628174,
+        18.661998748779297
+      ],
+      "builder" : "MetrobusModel.make() LOD0 (front+bellows+rear, wheels)",
+      "bytes" : 2589304,
+      "category" : "Vehicles",
+      "file" : "Vehicles\/Metrobus\/metrobus.usdz",
+      "imagesEmbedded" : 3,
+      "materials" : 7,
+      "notes" : [
+
+      ],
+      "reloadedTexturedMaterials" : 27,
+      "sourceTexturedMaterials" : 6,
+      "texturesWritten" : 1,
+      "triangles" : 41879
+    },
+    {
+      "boundingBoxSizeMeters" : [
+        3.2100000381469727,
+        3.3418400287628174,
+        12.034000396728516
+      ],
+      "builder" : "IETTVehicleModels.makeTemplate(...).lod0 (with wheels)",
+      "bytes" : 1982715,
+      "category" : "Vehicles",
+      "file" : "Vehicles\/IETT-Bus\/iett_bus.usdz",
+      "imagesEmbedded" : 3,
+      "materials" : 7,
+      "notes" : [
+
+      ],
+      "reloadedTexturedMaterials" : 15,
+      "sourceTexturedMaterials" : 6,
+      "texturesWritten" : 1,
+      "triangles" : 32017
+    },
+    {
+      "boundingBoxSizeMeters" : [
+        2.7420001029968262,
+        4.869999885559082,
+        94.900001525878906
+      ],
+      "builder" : "MetroTrainModel.make()",
+      "bytes" : 6775331,
+      "category" : "Vehicles",
+      "file" : "Vehicles\/Metro-M1A\/m1a_train.usdz",
+      "imagesEmbedded" : 25,
+      "materials" : 71,
+      "notes" : [
+
+      ],
+      "reloadedTexturedMaterials" : 136,
+      "sourceTexturedMaterials" : 71,
+      "texturesWritten" : 12,
+      "triangles" : 34184
+    },
+    {
+      "boundingBoxSizeMeters" : [
+        3.1999998092651367,
+        6.3625001907348633,
+        58.021999359130859
+      ],
+      "builder" : "T1VehicleModel.make(variant: 0)",
+      "bytes" : 3911845,
+      "category" : "Vehicles",
+      "file" : "Vehicles\/Tram-T1-Citadis\/t1_citadis.usdz",
+      "imagesEmbedded" : 7,
+      "materials" : 302,
+      "notes" : [
+
+      ],
+      "reloadedTexturedMaterials" : 302,
+      "sourceTexturedMaterials" : 302,
+      "texturesWritten" : 3,
+      "triangles" : 71968
+    },
+    {
+      "boundingBoxSizeMeters" : [
+        3.1999998092651367,
+        6.3625001907348633,
+        61.240001678466797
+      ],
+      "builder" : "T1VehicleModel.make(variant: 1)",
+      "bytes" : 3536206,
+      "category" : "Vehicles",
+      "file" : "Vehicles\/Tram-T1-Flexity\/t1_flexity.usdz",
+      "imagesEmbedded" : 7,
+      "materials" : 232,
+      "notes" : [
+
+      ],
+      "reloadedTexturedMaterials" : 232,
+      "sourceTexturedMaterials" : 232,
+      "texturesWritten" : 3,
+      "triangles" : 39912
+    },
+    {
+      "boundingBoxSizeMeters" : [
+        2.3619999885559082,
+        5.3724994659423828,
+        11.529999732971191
+      ],
+      "builder" : "T3VehicleModel.make()",
+      "bytes" : 6875094,
+      "category" : "Vehicles",
+      "file" : "Vehicles\/Tram-T3\/t3.usdz",
+      "imagesEmbedded" : 15,
+      "materials" : 61,
+      "notes" : [
+
+      ],
+      "reloadedTexturedMaterials" : 96,
+      "sourceTexturedMaterials" : 61,
+      "texturesWritten" : 7,
+      "triangles" : 43908
+    },
+    {
+      "boundingBoxSizeMeters" : [
+        3.0187997817993164,
+        6.4350004196166992,
+        83.462997436523438
+      ],
+      "builder" : "T4VehicleModel.make()",
+      "bytes" : 3290305,
+      "category" : "Vehicles",
+      "file" : "Vehicles\/Tram-T4\/t4.usdz",
+      "imagesEmbedded" : 7,
+      "materials" : 279,
+      "notes" : [
+
+      ],
+      "reloadedTexturedMaterials" : 279,
+      "sourceTexturedMaterials" : 279,
+      "texturesWritten" : 3,
+      "triangles" : 36096
+    },
+    {
+      "boundingBoxSizeMeters" : [
+        3.1999998092651367,
+        4.7650003433227539,
+        67.022003173828125
+      ],
+      "builder" : "T5VehicleModel.make()",
+      "bytes" : 4012700,
+      "category" : "Vehicles",
+      "file" : "Vehicles\/Tram-T5\/t5.usdz",
+      "imagesEmbedded" : 7,
+      "materials" : 384,
+      "notes" : [
+
+      ],
+      "reloadedTexturedMaterials" : 384,
+      "sourceTexturedMaterials" : 384,
+      "texturesWritten" : 3,
+      "triangles" : 87584
+    },
+    {
+      "boundingBoxSizeMeters" : [
+        3.0750000476837158,
+        6.7175002098083496,
+        112.40000152587891
+      ],
+      "builder" : "T6VehicleModel.make()",
+      "bytes" : 4035785,
+      "category" : "Vehicles",
+      "file" : "Vehicles\/Tram-T6\/t6.usdz",
+      "imagesEmbedded" : 7,
+      "materials" : 245,
+      "notes" : [
+
+      ],
+      "reloadedTexturedMaterials" : 245,
+      "sourceTexturedMaterials" : 245,
+      "texturesWritten" : 3,
+      "triangles" : 63064
+    },
+    {
+      "boundingBoxSizeMeters" : [
+        76.45703125,
+        10.690000534057617,
+        128.09765625
+      ],
+      "builder" : "StationModel.make + StationBridgeModel.make (stop 900431 Beykent, design arched)",
+      "bytes" : 1313523,
+      "category" : "Stations",
+      "file" : "Stations\/Metrobus-Station-Arched\/arched_beykent.usdz",
+      "imagesEmbedded" : 3,
+      "materials" : 4,
+      "notes" : [
+
+      ],
+      "reloadedTexturedMaterials" : 6,
+      "sourceTexturedMaterials" : 4,
+      "texturesWritten" : 1,
+      "triangles" : 12090
+    },
+    {
+      "boundingBoxSizeMeters" : [
+        65.5,
+        10.690000534057617,
+        116.841796875
+      ],
+      "builder" : "StationModel.make + StationBridgeModel.make (stop 900421 Cumhuriyet Mahallesi, design modular)",
+      "bytes" : 1065732,
+      "category" : "Stations",
+      "file" : "Stations\/Metrobus-Station-Modular\/modular_cumhuriyet_mahallesi.usdz",
+      "imagesEmbedded" : 3,
+      "materials" : 4,
+      "notes" : [
+
+      ],
+      "reloadedTexturedMaterials" : 6,
+      "sourceTexturedMaterials" : 4,
+      "texturesWritten" : 1,
+      "triangles" : 9886
+    },
+    {
+      "boundingBoxSizeMeters" : [
+        73.84765625,
+        10.690000534057617,
+        127.439453125
+      ],
+      "builder" : "StationModel.make + StationBridgeModel.make (stop 900331 Avcılar Merkez–Üniversite Kampüsü, design butterfly)",
+      "bytes" : 1276965,
+      "category" : "Stations",
+      "file" : "Stations\/Metrobus-Station-Butterfly\/butterfly_avcilar_merkez_universite_kampusu.usdz",
+      "imagesEmbedded" : 3,
+      "materials" : 4,
+      "notes" : [
+
+      ],
+      "reloadedTexturedMaterials" : 6,
+      "sourceTexturedMaterials" : 4,
+      "texturesWritten" : 1,
+      "triangles" : 11784
+    },
+    {
+      "boundingBoxSizeMeters" : [
+        70.2490234375,
+        10.690000534057617,
+        206.615234375
+      ],
+      "builder" : "StationModel.make + StationBridgeModel.make (stop 900251 Yenibosna, design flat)",
+      "bytes" : 1535207,
+      "category" : "Stations",
+      "file" : "Stations\/Metrobus-Station-Flat\/flat_yenibosna.usdz",
+      "imagesEmbedded" : 3,
+      "materials" : 4,
+      "notes" : [
+
+      ],
+      "reloadedTexturedMaterials" : 6,
+      "sourceTexturedMaterials" : 4,
+      "texturesWritten" : 1,
+      "triangles" : 14066
+    },
+    {
+      "boundingBoxSizeMeters" : [
+        6.4000000953674316,
+        3.3900001049041748,
+        2.4000000953674316
+      ],
+      "builder" : "IETTStopModels.makeTemplate(...).lod0",
+      "bytes" : 1034830,
+      "category" : "Stations",
+      "file" : "Stations\/IETT-Stop\/iett_stop.usdz",
+      "imagesEmbedded" : 5,
+      "materials" : 6,
+      "notes" : [
+
+      ],
+      "reloadedTexturedMaterials" : 6,
+      "sourceTexturedMaterials" : 6,
+      "texturesWritten" : 2,
+      "triangles" : 4967
+    },
+    {
+      "boundingBoxSizeMeters" : [
+        549.465087890625,
+        22.459999084472656,
+        495.997802734375
+      ],
+      "builder" : "ZincirlikuyuInterchange.make(night: false) LOD0",
+      "bytes" : 2389752,
+      "category" : "Stations",
+      "file" : "Stations\/Zincirlikuyu\/zincirlikuyu.usdz",
+      "imagesEmbedded" : 5,
+      "materials" : 10,
+      "notes" : [
+
+      ],
+      "reloadedTexturedMaterials" : 14,
+      "sourceTexturedMaterials" : 9,
+      "texturesWritten" : 2,
+      "triangles" : 16183
+    },
+    {
+      "boundingBoxSizeMeters" : [
+        505.25,
+        14.336818695068359,
+        303.162109375
+      ],
+      "builder" : "BeylikduzuTerminalModel.make(world.beylikduzu)",
+      "bytes" : 19562767,
+      "category" : "Stations",
+      "file" : "Stations\/Beylikduzu-Terminal\/beylikduzu_terminal.usdz",
+      "imagesEmbedded" : 21,
+      "materials" : 238,
+      "notes" : [
+
+      ],
+      "reloadedTexturedMaterials" : 260,
+      "sourceTexturedMaterials" : 238,
+      "texturesWritten" : 10,
+      "triangles" : 79939
+    },
+    {
+      "boundingBoxSizeMeters" : [
+        7.0600042343139648,
+        9.5699996948242188,
+        44.071784973144531
+      ],
+      "builder" : "RailPortalModel.make(route:distance:100,inwardSign:1,heightAt:8,groundAt:15)",
+      "bytes" : 15464538,
+      "category" : "Stations",
+      "file" : "Stations\/Metro-M1A-Portal\/m1a_portal.usdz",
+      "imagesEmbedded" : 21,
+      "materials" : 11,
+      "notes" : [
+
+      ],
+      "reloadedTexturedMaterials" : 11,
+      "sourceTexturedMaterials" : 11,
+      "texturesWritten" : 10,
+      "triangles" : 6516
+    },
+    {
+      "boundingBoxSizeMeters" : [
+        2.8499999046325684,
+        3.6570000648498535,
+        70.050003051757812
+      ],
+      "builder" : "T1StationModel.make(Tophane, 70)",
+      "bytes" : 13986296,
+      "category" : "Stations",
+      "file" : "Stations\/Tram-T1-Station\/t1_station.usdz",
+      "imagesEmbedded" : 21,
+      "materials" : 11,
+      "notes" : [
+
+      ],
+      "reloadedTexturedMaterials" : 11,
+      "sourceTexturedMaterials" : 10,
+      "texturesWritten" : 10,
+      "triangles" : 3032
+    },
+    {
+      "boundingBoxSizeMeters" : [
+        2.5,
+        3.4049999713897705,
+        18.011999130249023
+      ],
+      "builder" : "T3StationModel.make(Bahariye, 18)",
+      "bytes" : 9054390,
+      "category" : "Stations",
+      "file" : "Stations\/Tram-T3-Station\/t3_station.usdz",
+      "imagesEmbedded" : 15,
+      "materials" : 11,
+      "notes" : [
+
+      ],
+      "reloadedTexturedMaterials" : 11,
+      "sourceTexturedMaterials" : 11,
+      "texturesWritten" : 7,
+      "triangles" : 1470
+    },
+    {
+      "boundingBoxSizeMeters" : [
+        6,
+        4.6050000190734863,
+        62.012500762939453
+      ],
+      "builder" : "T4StationModel.make(Rami, 62)",
+      "bytes" : 13867692,
+      "category" : "Stations",
+      "file" : "Stations\/Tram-T4-Station\/t4_station.usdz",
+      "imagesEmbedded" : 21,
+      "materials" : 14,
+      "notes" : [
+
+      ],
+      "reloadedTexturedMaterials" : 14,
+      "sourceTexturedMaterials" : 12,
+      "texturesWritten" : 10,
+      "triangles" : 1632
+    },
+    {
+      "boundingBoxSizeMeters" : [
+        3.8102302551269531,
+        3.6549999713897705,
+        70.660003662109375
+      ],
+      "builder" : "T5StationModel.make(Cibali, 70)",
+      "bytes" : 10173197,
+      "category" : "Stations",
+      "file" : "Stations\/Tram-T5-Station\/t5_station.usdz",
+      "imagesEmbedded" : 15,
+      "materials" : 15,
+      "notes" : [
+
+      ],
+      "reloadedTexturedMaterials" : 15,
+      "sourceTexturedMaterials" : 12,
+      "texturesWritten" : 7,
+      "triangles" : 2668
+    },
+    {
+      "boundingBoxSizeMeters" : [
+        6.9853157997131348,
+        4.804999828338623,
+        132.42999267578125
+      ],
+      "builder" : "T6StationModel.make(Sirkeci, 42)",
+      "bytes" : 14720551,
+      "category" : "Stations",
+      "file" : "Stations\/Tram-T6-Station\/t6_station.usdz",
+      "imagesEmbedded" : 23,
+      "materials" : 42,
+      "notes" : [
+
+      ],
+      "reloadedTexturedMaterials" : 45,
+      "sourceTexturedMaterials" : 41,
+      "texturesWritten" : 11,
+      "triangles" : 8670
+    }
+  ],
+  "units" : "meters",
+  "up" : "y"
+}

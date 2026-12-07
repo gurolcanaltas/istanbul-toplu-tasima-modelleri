@@ -1,0 +1,343 @@
+[
+ {
+  "file": "Stations/Beylikduzu-Terminal/beylikduzu_terminal.usdz",
+  "imported_tris": 79939,
+  "blender_size_xyz": [
+   505.25,
+   303.162,
+   14.337
+  ],
+  "images": 10,
+  "materials": 237,
+  "glb_bytes": 20996680,
+  "glb_tris": 79939,
+  "manifest_tris": 79939,
+  "delta_vs_manifest_pct": 0.0
+ },
+ {
+  "file": "Stations/IETT-Stop/iett_stop.usdz",
+  "imported_tris": 4967,
+  "blender_size_xyz": [
+   6.4,
+   2.4,
+   3.39
+  ],
+  "images": 2,
+  "materials": 6,
+  "glb_bytes": 1059376,
+  "glb_tris": 4967,
+  "manifest_tris": 4967,
+  "delta_vs_manifest_pct": 0.0
+ },
+ {
+  "file": "Stations/Metro-M1A-Portal/m1a_portal.usdz",
+  "imported_tris": 6516,
+  "blender_size_xyz": [
+   7.06,
+   44.072,
+   9.57
+  ],
+  "images": 10,
+  "materials": 11,
+  "glb_bytes": 16176312,
+  "glb_tris": 6516,
+  "manifest_tris": 6516,
+  "delta_vs_manifest_pct": 0.0
+ },
+ {
+  "file": "Stations/Metrobus-Station-Arched/arched_beykent.usdz",
+  "imported_tris": 12090,
+  "blender_size_xyz": [
+   76.456,
+   128.097,
+   10.69
+  ],
+  "images": 1,
+  "materials": 3,
+  "glb_bytes": 1387892,
+  "glb_tris": 12090,
+  "manifest_tris": 12090,
+  "delta_vs_manifest_pct": 0.0
+ },
+ {
+  "file": "Stations/Metrobus-Station-Butterfly/butterfly_avcilar_merkez_universite_kampusu.usdz",
+  "imported_tris": 11784,
+  "blender_size_xyz": [
+   73.848,
+   127.439,
+   10.69
+  ],
+  "images": 1,
+  "materials": 3,
+  "glb_bytes": 1349320,
+  "glb_tris": 11784,
+  "manifest_tris": 11784,
+  "delta_vs_manifest_pct": 0.0
+ },
+ {
+  "file": "Stations/Metrobus-Station-Flat/flat_yenibosna.usdz",
+  "imported_tris": 14066,
+  "blender_size_xyz": [
+   70.248,
+   206.615,
+   10.69
+  ],
+  "images": 1,
+  "materials": 3,
+  "glb_bytes": 1621336,
+  "glb_tris": 14066,
+  "manifest_tris": 14066,
+  "delta_vs_manifest_pct": 0.0
+ },
+ {
+  "file": "Stations/Metrobus-Station-Modular/modular_cumhuriyet_mahallesi.usdz",
+  "imported_tris": 9886,
+  "blender_size_xyz": [
+   65.5,
+   116.842,
+   10.69
+  ],
+  "images": 1,
+  "materials": 3,
+  "glb_bytes": 1126752,
+  "glb_tris": 9886,
+  "manifest_tris": 9886,
+  "delta_vs_manifest_pct": 0.0
+ },
+ {
+  "file": "Stations/Tram-T1-Station/t1_station.usdz",
+  "imported_tris": 3032,
+  "blender_size_xyz": [
+   2.85,
+   70.05,
+   3.657
+  ],
+  "images": 10,
+  "materials": 11,
+  "glb_bytes": 14588960,
+  "glb_tris": 3032,
+  "manifest_tris": 3032,
+  "delta_vs_manifest_pct": 0.0
+ },
+ {
+  "file": "Stations/Tram-T3-Station/t3_station.usdz",
+  "imported_tris": 1470,
+  "blender_size_xyz": [
+   2.5,
+   18.012,
+   3.405
+  ],
+  "images": 7,
+  "materials": 11,
+  "glb_bytes": 9315344,
+  "glb_tris": 1470,
+  "manifest_tris": 1470,
+  "delta_vs_manifest_pct": 0.0
+ },
+ {
+  "file": "Stations/Tram-T4-Station/t4_station.usdz",
+  "imported_tris": 1632,
+  "blender_size_xyz": [
+   6.0,
+   62.013,
+   4.605
+  ],
+  "images": 10,
+  "materials": 14,
+  "glb_bytes": 14463692,
+  "glb_tris": 1632,
+  "manifest_tris": 1632,
+  "delta_vs_manifest_pct": 0.0
+ },
+ {
+  "file": "Stations/Tram-T5-Station/t5_station.usdz",
+  "imported_tris": 2668,
+  "blender_size_xyz": [
+   3.81,
+   70.66,
+   3.655
+  ],
+  "images": 7,
+  "materials": 15,
+  "glb_bytes": 10552692,
+  "glb_tris": 2668,
+  "manifest_tris": 2668,
+  "delta_vs_manifest_pct": 0.0
+ },
+ {
+  "file": "Stations/Tram-T6-Station/t6_station.usdz",
+  "imported_tris": 8670,
+  "blender_size_xyz": [
+   6.985,
+   132.43,
+   4.805
+  ],
+  "images": 11,
+  "materials": 42,
+  "glb_bytes": 15405260,
+  "glb_tris": 8670,
+  "manifest_tris": 8670,
+  "delta_vs_manifest_pct": 0.0
+ },
+ {
+  "file": "Stations/Zincirlikuyu/zincirlikuyu.usdz",
+  "imported_tris": 16183,
+  "blender_size_xyz": [
+   549.465,
+   495.998,
+   22.46
+  ],
+  "images": 2,
+  "materials": 10,
+  "glb_bytes": 2451764,
+  "glb_tris": 16183,
+  "manifest_tris": 16183,
+  "delta_vs_manifest_pct": 0.0
+ },
+ {
+  "file": "Vehicles/IETT-Bus/iett_bus.usdz",
+  "imported_tris": 32017,
+  "blender_size_xyz": [
+   3.21,
+   12.034,
+   3.342
+  ],
+  "images": 1,
+  "materials": 7,
+  "glb_bytes": 2487520,
+  "glb_tris": 32017,
+  "manifest_tris": 32017,
+  "delta_vs_manifest_pct": 0.0
+ },
+ {
+  "file": "Vehicles/Metro-M1A/m1a_train.usdz",
+  "imported_tris": 34184,
+  "blender_size_xyz": [
+   2.742,
+   94.9,
+   4.87
+  ],
+  "images": 12,
+  "materials": 71,
+  "glb_bytes": 8971884,
+  "glb_tris": 34184,
+  "manifest_tris": 34184,
+  "delta_vs_manifest_pct": 0.0
+ },
+ {
+  "file": "Vehicles/Metrobus/metrobus.usdz",
+  "imported_tris": 41879,
+  "blender_size_xyz": [
+   3.21,
+   18.662,
+   3.342
+  ],
+  "images": 1,
+  "materials": 7,
+  "glb_bytes": 3367972,
+  "glb_tris": 41879,
+  "manifest_tris": 41879,
+  "delta_vs_manifest_pct": 0.0
+ },
+ {
+  "file": "Vehicles/Tram-T1-Citadis/t1_citadis.usdz",
+  "imported_tris": 71968,
+  "blender_size_xyz": [
+   3.2,
+   58.022,
+   6.363
+  ],
+  "images": 3,
+  "materials": 302,
+  "glb_bytes": 6066396,
+  "glb_tris": 71968,
+  "manifest_tris": 71968,
+  "delta_vs_manifest_pct": 0.0
+ },
+ {
+  "file": "Vehicles/Tram-T1-Flexity/t1_flexity.usdz",
+  "imported_tris": 39912,
+  "blender_size_xyz": [
+   3.2,
+   61.24,
+   6.363
+  ],
+  "images": 3,
+  "materials": 232,
+  "glb_bytes": 5160844,
+  "glb_tris": 39912,
+  "manifest_tris": 39912,
+  "delta_vs_manifest_pct": 0.0
+ },
+ {
+  "file": "Vehicles/Tram-T3/t3.usdz",
+  "imported_tris": 43908,
+  "blender_size_xyz": [
+   2.362,
+   11.53,
+   5.372
+  ],
+  "images": 7,
+  "materials": 61,
+  "glb_bytes": 7761440,
+  "glb_tris": 43908,
+  "manifest_tris": 43908,
+  "delta_vs_manifest_pct": 0.0
+ },
+ {
+  "file": "Vehicles/Tram-T4/t4.usdz",
+  "imported_tris": 36096,
+  "blender_size_xyz": [
+   3.019,
+   83.463,
+   6.435
+  ],
+  "images": 3,
+  "materials": 279,
+  "glb_bytes": 4904728,
+  "glb_tris": 36096,
+  "manifest_tris": 36096,
+  "delta_vs_manifest_pct": 0.0
+ },
+ {
+  "file": "Vehicles/Tram-T5/t5.usdz",
+  "imported_tris": 87584,
+  "blender_size_xyz": [
+   3.2,
+   67.022,
+   4.765
+  ],
+  "images": 3,
+  "materials": 384,
+  "glb_bytes": 6547056,
+  "glb_tris": 87584,
+  "manifest_tris": 87584,
+  "delta_vs_manifest_pct": 0.0
+ },
+ {
+  "file": "Vehicles/Tram-T6/t6.usdz",
+  "imported_tris": 63064,
+  "blender_size_xyz": [
+   3.075,
+   112.4,
+   6.718
+  ],
+  "images": 3,
+  "materials": 245,
+  "glb_bytes": 6301152,
+  "glb_tris": 63064,
+  "manifest_tris": 63064,
+  "delta_vs_manifest_pct": 0.0
+ },
+ {
+  "file": "Stations/Metrobus-Station-Kit/metrobus_station_kit_v2.glb",
+  "imported_tris": 2528,
+  "blender_size_xyz": [
+   8.58,
+   17.0,
+   16.37
+  ],
+  "images": 0,
+  "materials": 6
+ }
+]

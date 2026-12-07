@@ -1,0 +1,13 @@
+exec(open(LIB).read())
+exec(open(D+"render_setup.py").read())
+s.eevee.taa_render_samples = 128
+RES = (1600, 900)
+shot('bus_front', (0, 17.5, 1.6), (0, 0, 1.55), lens=50, res=RES, sun_side=25)
+shot('bus_rear', (0, -17.5, 1.6), (0, 0, 1.55), lens=50, res=RES, sun_side=25)
+shot('bus_right', (24, 0, 1.6), (0, 0, 1.5), lens=50, res=RES, sun_side=20)
+shot('bus_left', (-24, 0, 1.6), (0, 0, 1.5), lens=50, res=RES, sun_side=-20)
+shot('bus_threequarter_front', (10.5, 12.5, 2.1), (.1, 1.1, 1.42), lens=38, res=RES, sun_side=30)
+shot('bus_threequarter_rear', (9.0, -13.5, 2.1), (.1, -1.1, 1.42), lens=38, res=RES, sun_side=-30)
+shot('bus_closeup_door', (4.6, 5.0, 1.5), (1.05, 3.9, 1.35), lens=30, res=RES, sun_side=25)
+shot('bus_closeup_front', (3.2, 10.8, 1.25), (.2, 5.9, 1.45), lens=34, res=RES, sun_side=25)
+print('rendered')

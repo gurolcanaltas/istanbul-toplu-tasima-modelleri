@@ -1,0 +1,9 @@
+{
+  "_comment": "Sample stations. length = corridor.json stops[].length, width/height/canopy = NetworkSceneData rules over station-designs.json (arched default 7.2 m / 4.7 m, others 5.8 m / 4.2 m, clamped width >= 4). outerLeft/outerRight = StationBridgeSpans rule max(10, edge + 1.5 + 2.1) estimated from station_bridge_spans.json ways (verify against the app's StationBridgeLayout dump). deckHeight = maxRoad + 6.7 with a flat road.",
+  "generic": { "id": "generic", "name": "Generic", "length": 120, "width": 5.8, "height": 4.2, "canopy": "modular", "outerLeft": 22, "outerRight": 22, "deckHeight": 6.7, "entrance": -1 },
+  "stations": [
+    { "id": "900211", "slug": "zeytinburnu", "name": "Zeytinburnu", "length": 116.7, "width": 7.2, "height": 4.7, "canopy": "arched", "outerLeft": 20.5, "outerRight": 35.8, "deckHeight": 6.7, "entrance": -1 },
+    { "id": "900181", "slug": "topkapi", "name": "Topkapı–Şehit Mustafa Cambaz", "length": 70, "width": 4.0, "height": 4.2, "canopy": "butterfly", "outerLeft": 21.0, "outerRight": 23.7, "deckHeight": 6.7, "entrance": -1 },
+    { "id": "900091", "slug": "mecidiyekoy", "name": "Mecidiyeköy", "length": 113.3, "width": 7.0, "height": 4.7, "canopy": "arched", "outerLeft": 25.7, "outerRight": 44.7, "deckHeight": 6.7, "entrance": -1 }
+  ]
+}

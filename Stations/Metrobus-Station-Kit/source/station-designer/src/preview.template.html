@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Station Designer v2</title>
+<style>
+  :root { --panel: rgba(255,255,255,.86); --ink: #2b2e33; --muted: #6b6f76; --line: rgba(0,0,0,.08); --accent: #b86a55; }
+  :root[data-night="1"] { --panel: rgba(22,26,38,.82); --ink: #e8e9ee; --muted: #9aa0ad; --line: rgba(255,255,255,.1); }
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #e9e4dc; font: 13px/1.35 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; color: var(--ink); }
+  canvas { display: block; }
+  #panel { position: fixed; top: 16px; left: 16px; width: 270px; max-width: calc(100vw - 32px); box-sizing: border-box; padding: 14px 14px 12px; border-radius: 14px;
+    background: var(--panel); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); box-shadow: 0 6px 24px rgba(0,0,0,.12); }
+  #panel h1 { margin: 0 0 2px; font-size: 15px; font-weight: 650; letter-spacing: -.01em; }
+  #panel .sub { color: var(--muted); font-size: 12px; margin-bottom: 10px; }
+  .row { display: flex; gap: 6px; margin: 8px 0; flex-wrap: wrap; }
+  select, button { font: inherit; color: var(--ink); background: transparent; border: 1px solid var(--line); border-radius: 8px; padding: 5px 9px; cursor: pointer; }
+  select { width: 100%; }
+  button[aria-pressed="true"] { background: var(--accent); color: #fff; border-color: transparent; }
+  #stats { font: 11.5px/1.5 ui-monospace, SFMono-Regular, Menlo, monospace; color: var(--muted); white-space: pre; margin-top: 6px; }
+  body.noui #panel { display: none; }
+</style>
+<script type="importmap">
+{ "imports": {
+  "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+  "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+} }
+</script>
+</head>
+<body>
+<div id="panel">
+  <h1>Metrobus station v2</h1>
+  <div class="sub">three.js design preview · exported as GLB for SceneKit</div>
+  <select id="station"></select>
+  <div class="row">
+    <button id="day" aria-pressed="true">Day</button><button id="night">Night</button>
+    <button id="lod0" aria-pressed="true">LOD0</button><button id="lod1">LOD1</button>
+  </div>
+  <div class="row">
+    <button data-view="overview">Overview</button><button data-view="platform">Platform</button><button data-view="bridge">Bridge</button><button data-view="far">Far</button>
+  </div>
+  <div id="stats"></div>
+</div>
+<script type="module">
+/*__KIT__*/
+
+/*__APP__*/
+</script>
+</body>
+</html>
